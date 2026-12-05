@@ -123,6 +123,9 @@ int main(int argc, char* argv[]) {
         }
     }
 
+    // This problem has a greedy solution, always print the current color you're at and otherwise print the next color in the sequnce going in reverse
+    // But since we always start at red we should always exaughst all the red printings first then move on to violet...
+
     for (int j = 0; j < color_counts[0]; j++) {
         printf("%c", color_chars[0]);
     }
